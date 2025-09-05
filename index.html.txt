@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Заправка картриджей</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      color: #333;
+      line-height: 1.6;
+    }
+    header {
+      background: linear-gradient(135deg, #0066cc, #00a86b);
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 15px;
+      font-size: 2.8em;
+    }
+    header p {
+      margin: 0 0 20px;
+      font-size: 1.3em;
+    }
+    .cta-btn {
+      display: inline-block;
+      padding: 15px 30px;
+      font-size: 1.2em;
+      color: white;
+      background: #ff6600;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .cta-btn:hover {
+      background: #cc5200;
+    }
+    section {
+      max-width: 1000px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      color: #0066cc;
+      margin-bottom: 20px;
+      text-align: center;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+    .steps {
+      counter-reset: step;
+    }
+    .steps .card {
+      position: relative;
+      padding-top: 50px;
+    }
+    .steps .card::before {
+      counter-increment: step;
+      content: counter(step);
+      position: absolute;
+      top: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 35px;
+      height: 35px;
+      background: #0066cc;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+    .contacts {
+      text-align: center;
+    }
+    .contacts a {
+      display: inline-block;
+      margin: 8px;
+      padding: 12px 25px;
+      color: white;
+      background: #0066cc;
+      border-radius: 5px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .contacts a:hover {
+      background: #004c99;
+    }
+    form {
+      max-width: 500px;
+      margin: 30px auto;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    }
+    form input, form button {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1em;
+    }
+    form button {
+      background: #00a86b;
+      color: white;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    form button:hover {
+      background: #008f59;
+    }
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 30px 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Заправка картриджей в вашем городе</h1>
+  <p>Быстро, качественно и с гарантией до 6 месяцев</p>
+  <a href="#contacts" class="cta-btn">Заказать заправку</a>
+</header>
+
+<section>
+  <h2>Наши услуги</h2>
+  <div class="grid">
+    <div class="card">Заправка лазерных картриджей</div>
+    <div class="card">Восстановление и ремонт картриджей</div>
+    <div class="card">Чистка и диагностика принтеров</div>
+    <div class="card">Продажа новых и восстановленных картриджей</div>
+  </div>
+</section>
+
+<section>
+  <h2>Почему выбирают нас</h2>
+  <div class="grid">
+    <div class="card">Опытные мастера с более чем 5-летним стажем</div>
+    <div class="card">Используем только качественные расходные материалы</div>
+    <div class="card">Выезд к клиенту и бесплатная диагностика</div>
+    <div class="card">Гарантия на все работы и услуги</div>
+  </div>
+</section>
+
+<section>
+  <h2>Как мы работаем</h2>
+  <div class="grid steps">
+    <div class="card">Вы звоните или оставляете заявку</div>
+    <div class="card">Мастер приезжает к вам или принимает картридж в офисе</div>
+    <div class="card">Заправка/ремонт выполняется за 20–30 минут</div>
+    <div class="card">Вы получаете готовый картридж с гарантией</div>
+  </div>
+</section>
+
+<section id="contacts">
+  <h2>Оставьте заявку</h2>
+  <form action="https://formspree.io/f/yourformid" method="POST">
+    <input type="text" name="name" placeholder="Ваше имя" required>
+    <input type="tel" name="phone" placeholder="Ваш телефон" required>
+    <button type="submit">Отправить заявку</button>
+  </form>
+
+  <h2>Контакты</h2>
+  <p style="text-align:center;">Свяжитесь с нами любым удобным способом:</p>
+  <div class="contacts">
+    <a href="tel:+79990000000">📞 Позвонить</a>
+    <a href="https://t.me/username">💬 Telegram</a>
+    <a href="https://wa.me/79990000000">📱 WhatsApp</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 Заправка картриджей. Все права защищены.</p>
+</footer>
+
+</body>
+</html>
